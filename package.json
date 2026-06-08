@@ -1,0 +1,12 @@
+{
+  "name": "william-relay",
+  "version": "1.0.0",
+  "description": "Relay server per l'online 1v1 di William's journey",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.21.0"
+  }
+}
